@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T13:23:17.740Z",
+ "at": "2026-12-01T16:20:15.964Z",
  "resorts": {
   "snowbasin": {
    "lifts": "3/13",
@@ -28,8 +28,8 @@
    "lifts": "0/5",
    "trails": "0/118",
    "road": {
-    "status": "Closed",
-    "message": "Highway 210 is closed for avalanche mitigation. Estimated opening at 8am."
+    "status": "Open",
+    "message": ""
    },
    "overnight": 1,
    "h24": 1,
@@ -37,7 +37,7 @@
    "storm": 1,
    "season": 77.5,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-01T13:00:00.000Z",
+   "updated": "2026-12-01T16:00:00.000Z",
    "ok": true
   },
   "brighton": {
@@ -48,7 +48,7 @@
    "d7": 9,
    "base": 30,
    "season": 85,
-   "lifts": "0/8",
+   "lifts": "3/8",
    "trails": "33/76",
    "updated": "2026-12-01T12:45:17Z",
    "ok": true
@@ -84,8 +84,8 @@
    "ok": true
   },
   "jackson": {
-   "lifts": "0/13",
-   "trails": "12/140",
+   "lifts": "5/13",
+   "trails": "16/140",
    "overnight": 1,
    "h24": 6,
    "h48": 7,
