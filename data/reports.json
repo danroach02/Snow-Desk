@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T07:35:31.448Z",
+ "at": "2026-12-01T10:51:59.365Z",
  "resorts": {
   "snowbasin": {
    "lifts": "3/13",
@@ -28,16 +28,16 @@
    "lifts": "0/5",
    "trails": "0/118",
    "road": {
-    "status": "Open",
-    "message": "Highway 210 will close at 12:30am for avalanche mitigation testing. Estimated opening at 8am."
+    "status": "Closed",
+    "message": "Highway 210 is closed for avalanche mitigation. Estimated opening at 8am."
    },
-   "overnight": 0,
-   "h24": 0,
+   "overnight": 1,
+   "h24": 1,
    "base": 37,
-   "storm": 0,
-   "season": 75.5,
+   "storm": 1,
+   "season": 76.5,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-01T07:00:00.000Z",
+   "updated": "2026-12-01T10:00:00.000Z",
    "ok": true
   },
   "brighton": {
