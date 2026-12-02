@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T12:28:12.667Z",
+ "at": "2026-12-02T15:32:04.394Z",
  "resorts": {
   "snowbasin": {
    "lifts": "3/13",
@@ -10,18 +10,18 @@
    "d7": 21,
    "base": 35,
    "season": 35,
-   "updated": "2026-12-01T12:47:00.000Z",
+   "updated": "2026-12-02T12:37:00.000Z",
    "ok": true
   },
   "snowbird": {
-   "overnight": 1,
-   "h24": 2,
-   "h48": 2,
-   "h72": 2,
-   "d7": 6,
+   "overnight": 0,
+   "h24": 0,
+   "h48": 1,
+   "h72": 1,
+   "d7": 5,
    "base": 39,
-   "season": 86,
-   "updated": "2026-12-01T12:45:00.000Z",
+   "season": 85,
+   "updated": "2026-12-02T12:30:00.000Z",
    "ok": true
   },
   "alta": {
@@ -37,20 +37,20 @@
    "storm": 0,
    "season": 77,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-02T12:00:00.000Z",
+   "updated": "2026-12-02T15:00:00.000Z",
    "ok": true
   },
   "brighton": {
-   "overnight": 2,
-   "h24": 3,
+   "overnight": 0,
+   "h24": 0,
    "h48": 3,
-   "h72": 9,
+   "h72": 3,
    "d7": 9,
    "base": 30,
-   "season": 85,
+   "season": 86,
    "lifts": "0/8",
    "trails": "33/76",
-   "updated": "2026-12-01T12:45:17Z",
+   "updated": "2026-12-02T15:31:20Z",
    "ok": true
   },
   "solitude": {
@@ -70,9 +70,9 @@
   },
   "deervalley": {
    "overnight": 0,
-   "h24": 1,
-   "h48": 0,
-   "h72": 3,
+   "h24": 0,
+   "h48": 1,
+   "h72": 0,
    "d7": 0,
    "base": 18,
    "season": 30,
@@ -80,22 +80,22 @@
    "lifts": "3/32",
    "trails": "4/209",
    "status": "Closed",
-   "updated": "2026-12-01T05:45:18-0700",
+   "updated": "2026-12-02T05:57:43-0700",
    "ok": true
   },
   "jackson": {
    "lifts": "0/13",
-   "trails": "26/140",
-   "overnight": 1,
-   "h24": 6,
-   "h48": 7,
-   "d7": 27,
-   "base": 35,
-   "season": 73,
-   "midOvernight": 1,
-   "midBase": 22,
+   "trails": "28/140",
+   "overnight": 4,
+   "h24": 4,
+   "h48": 10,
+   "d7": 31,
+   "base": 38,
+   "season": 77,
+   "midOvernight": 4,
+   "midBase": 24,
    "where": "Upper mountain",
-   "updated": "2026-12-01T13:01:00.000Z",
+   "updated": "2026-12-02T13:00:00.000Z",
    "ok": true
   }
  }
