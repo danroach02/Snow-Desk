@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T19:14:02.306Z",
+ "at": "2026-12-05T20:11:37.213Z",
  "resorts": {
   "snowbasin": {
    "lifts": "5/13",
@@ -15,7 +15,7 @@
   },
   "snowbird": {
    "overnight": 5,
-   "h24": 12,
+   "h24": 8,
    "h48": 19,
    "h72": 20,
    "d7": 21,
@@ -32,12 +32,12 @@
     "message": ""
    },
    "overnight": 5,
-   "h24": 13,
+   "h24": 12,
    "base": 53,
    "storm": 18,
    "season": 95,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-05T19:00:00.000Z",
+   "updated": "2026-12-05T20:00:00.000Z",
    "ok": true
   },
   "brighton": {
@@ -50,7 +50,7 @@
    "season": 108,
    "lifts": "5/8",
    "trails": "38/76",
-   "updated": "2026-12-05T18:28:48Z",
+   "updated": "2026-12-05T19:36:42Z",
    "ok": true
   },
   "solitude": {
