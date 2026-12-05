@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T16:01:55.247Z",
+ "at": "2026-12-05T17:07:05.396Z",
  "resorts": {
   "snowbasin": {
    "lifts": "5/13",
@@ -14,30 +14,30 @@
    "ok": true
   },
   "snowbird": {
-   "overnight": 4,
-   "h24": 15,
-   "h48": 18,
-   "h72": 19,
-   "d7": 20,
+   "overnight": 5,
+   "h24": 14,
+   "h48": 19,
+   "h72": 20,
+   "d7": 21,
    "base": 50,
-   "season": 104,
-   "updated": "2026-12-05T15:00:00.000Z",
+   "season": 105,
+   "updated": "2026-12-05T16:00:00.000Z",
    "ok": true
   },
   "alta": {
-   "lifts": "2/5",
-   "trails": "20/118",
+   "lifts": "5/5",
+   "trails": "74/118",
    "road": {
     "status": "4x4 or Chains Req",
     "message": ""
    },
-   "overnight": 2,
-   "h24": 12,
-   "base": 49,
-   "storm": 15,
-   "season": 92,
+   "overnight": 4,
+   "h24": 14,
+   "base": 51,
+   "storm": 17,
+   "season": 94,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-05T15:00:00.000Z",
+   "updated": "2026-12-05T17:00:00.000Z",
    "ok": true
   },
   "brighton": {
@@ -48,9 +48,9 @@
    "d7": 26,
    "base": 30,
    "season": 108,
-   "lifts": "6/8",
+   "lifts": "5/8",
    "trails": "33/76",
-   "updated": "2026-12-05T14:41:13Z",
+   "updated": "2026-12-05T16:25:01Z",
    "ok": true
   },
   "solitude": {
@@ -75,16 +75,16 @@
    "h72": 12,
    "d7": 14,
    "base": 27,
-   "season": 43,
+   "season": 44,
    "where": "Mid-Mountain",
    "lifts": "6/32",
-   "trails": "6/209",
+   "trails": "12/209",
    "status": "Open",
-   "updated": "2026-12-05T07:01:36-0700",
+   "updated": "2026-12-05T09:18:56-0700",
    "ok": true
   },
   "jackson": {
-   "lifts": "3/13",
+   "lifts": "9/13",
    "trails": "54/140",
    "overnight": 3,
    "h24": 5,
