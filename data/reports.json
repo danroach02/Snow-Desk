@@ -1,16 +1,16 @@
 {
- "at": "2026-12-05T11:12:39.196Z",
+ "at": "2026-12-05T12:08:09.900Z",
  "resorts": {
   "snowbasin": {
    "lifts": "5/13",
    "trails": "23/115",
-   "overnight": 4,
-   "h24": 6,
+   "overnight": 12,
+   "h24": 18,
    "since5": null,
-   "d7": 22,
-   "base": 39,
-   "season": 39,
-   "updated": "2026-12-04T12:01:00.000Z",
+   "d7": 30,
+   "base": 51,
+   "season": 51,
+   "updated": "2026-12-05T11:57:00.000Z",
    "ok": true
   },
   "snowbird": {
@@ -31,11 +31,11 @@
     "status": "4x4 or Chains Req",
     "message": ""
    },
-   "overnight": 1,
-   "h24": 11,
+   "overnight": 2,
+   "h24": 12,
    "base": 49,
-   "storm": 12,
-   "season": 90,
+   "storm": 13,
+   "season": 91,
    "where": "12-hour total at the study plot",
    "updated": "2026-12-05T11:00:00.000Z",
    "ok": true
@@ -69,18 +69,18 @@
    "ok": true
   },
   "deervalley": {
-   "overnight": 0,
-   "h24": 5,
-   "h48": 5,
+   "overnight": 2,
+   "h24": 7,
+   "h48": 11,
    "h72": 6,
-   "d7": 9,
+   "d7": 13,
    "base": 20,
-   "season": 36,
+   "season": 43,
    "where": "Mid-Mountain",
    "lifts": "3/32",
    "trails": "4/209",
    "status": "Open",
-   "updated": "2026-12-04T09:11:22-0700",
+   "updated": "2026-12-05T04:50:09-0700",
    "ok": true
   },
   "jackson": {
