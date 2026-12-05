@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T17:07:05.396Z",
+ "at": "2026-12-05T17:59:31.970Z",
  "resorts": {
   "snowbasin": {
    "lifts": "5/13",
@@ -26,7 +26,7 @@
   },
   "alta": {
    "lifts": "5/5",
-   "trails": "74/118",
+   "trails": "87/118",
    "road": {
     "status": "4x4 or Chains Req",
     "message": ""
@@ -49,8 +49,8 @@
    "base": 30,
    "season": 108,
    "lifts": "5/8",
-   "trails": "33/76",
-   "updated": "2026-12-05T16:25:01Z",
+   "trails": "38/76",
+   "updated": "2026-12-05T17:19:39Z",
    "ok": true
   },
   "solitude": {
@@ -62,10 +62,10 @@
    "base": 38,
    "season": 80,
    "where": "Mid-Mountain",
-   "lifts": "4/9",
-   "trails": "15/82",
+   "lifts": "5/9",
+   "trails": "23/82",
    "status": "Open",
-   "updated": "2026-12-05T05:44:06-0700",
+   "updated": "2026-12-05T10:28:09-0700",
    "ok": true
   },
   "deervalley": {
@@ -84,8 +84,8 @@
    "ok": true
   },
   "jackson": {
-   "lifts": "9/13",
-   "trails": "54/140",
+   "lifts": "10/13",
+   "trails": "55/140",
    "overnight": 3,
    "h24": 5,
    "h48": 6,
