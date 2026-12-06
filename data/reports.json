@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:02:15.888Z",
+ "at": "2026-12-06T16:02:01.659Z",
  "resorts": {
   "snowbasin": {
    "lifts": "5/13",
@@ -15,7 +15,7 @@
   },
   "snowbird": {
    "overnight": 0,
-   "h24": 13,
+   "h24": 5,
    "h48": 21,
    "h72": 24,
    "d7": 26,
@@ -28,7 +28,7 @@
    "lifts": "0/5",
    "trails": "0/118",
    "road": {
-    "status": "4x4 or Chains Req",
+    "status": "Open",
     "message": ""
    },
    "overnight": 0,
@@ -37,7 +37,7 @@
    "storm": 0,
    "season": 103,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-06T14:00:00.000Z",
+   "updated": "2026-12-06T15:00:00.000Z",
    "ok": true
   },
   "brighton": {
@@ -70,21 +70,21 @@
   },
   "deervalley": {
    "overnight": 2,
-   "h24": 7,
+   "h24": 2,
    "h48": 12,
    "h72": 12,
    "d7": 14,
    "base": 27,
    "season": 45,
    "where": "Mid-Mountain",
-   "lifts": "6/32",
+   "lifts": "4/32",
    "trails": "13/209",
    "status": "Open",
-   "updated": "2026-12-06T05:27:05-0700",
+   "updated": "2026-12-06T08:57:24-0700",
    "ok": true
   },
   "jackson": {
-   "lifts": "0/13",
+   "lifts": "10/13",
    "trails": "55/140",
    "overnight": 1,
    "h24": 4,
