@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T21:05:55.522Z",
+ "at": "2026-12-06T22:03:45.960Z",
  "resorts": {
   "snowbasin": {
    "lifts": "5/13",
@@ -26,7 +26,7 @@
   },
   "alta": {
    "lifts": "5/5",
-   "trails": "100/118",
+   "trails": "88/118",
    "road": {
     "status": "Open",
     "message": ""
@@ -63,7 +63,7 @@
    "season": 87,
    "where": "Mid-Mountain",
    "lifts": "5/9",
-   "trails": "23/82",
+   "trails": "31/82",
    "status": "Open",
    "updated": "2026-12-06T05:34:09-0700",
    "ok": true
