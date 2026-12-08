@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T11:17:10.080Z",
+ "at": "2026-12-08T12:24:16.063Z",
  "resorts": {
   "snowbasin": {
    "lifts": "4/13",
@@ -37,7 +37,7 @@
    "storm": 0,
    "season": 104,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-08T11:00:00.000Z",
+   "updated": "2026-12-08T12:00:00.000Z",
    "ok": true
   },
   "brighton": {
@@ -56,16 +56,16 @@
   "solitude": {
    "overnight": 0,
    "h24": 0,
-   "h48": 5,
-   "h72": 16,
-   "d7": 24,
-   "base": 39,
+   "h48": 0,
+   "h72": 5,
+   "d7": 22,
+   "base": 37,
    "season": 87,
    "where": "Mid-Mountain",
    "lifts": "5/9",
    "trails": "32/82",
    "status": "Open",
-   "updated": "2026-12-07T05:23:42-0700",
+   "updated": "2026-12-08T05:18:39-0700",
    "ok": true
   },
   "deervalley": {
