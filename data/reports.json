@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:17:15.726Z",
+ "at": "2026-12-12T02:05:24.626Z",
  "resorts": {
   "snowbasin": {
    "lifts": "6/13",
@@ -33,11 +33,11 @@
    },
    "overnight": 2,
    "h24": 2,
-   "base": 48,
+   "base": 49,
    "storm": 2,
    "season": 106,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-12T00:00:00.000Z",
+   "updated": "2026-12-12T01:00:00.000Z",
    "ok": true
   },
   "brighton": {
