@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T23:18:16.868Z",
+ "at": "2026-12-14T02:01:58.740Z",
  "resorts": {
   "snowbasin": {
    "lifts": "10/13",
@@ -25,19 +25,19 @@
    "ok": true
   },
   "alta": {
-   "lifts": "2/5",
-   "trails": "54/118",
+   "lifts": "0/5",
+   "trails": "0/118",
    "road": {
     "status": "Open",
     "message": ""
    },
    "overnight": 0,
-   "h24": 3,
+   "h24": 2,
    "base": 57,
    "storm": 0,
    "season": 122,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-13T23:00:00.000Z",
+   "updated": "2026-12-14T01:00:00.000Z",
    "ok": true
   },
   "brighton": {
