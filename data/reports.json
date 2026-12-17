@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T20:54:53.830Z",
+ "at": "2026-12-17T21:52:41.516Z",
  "resorts": {
   "snowbasin": {
    "lifts": "10/13",
@@ -26,7 +26,7 @@
   },
   "alta": {
    "lifts": "5/5",
-   "trails": "110/118",
+   "trails": "105/118",
    "road": {
     "status": "Open",
     "message": ""
@@ -85,7 +85,7 @@
   },
   "jackson": {
    "lifts": "11/13",
-   "trails": "89/140",
+   "trails": "92/140",
    "overnight": 0,
    "h24": 0,
    "h48": 7,
