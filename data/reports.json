@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:18:34.203Z",
+ "at": "2026-12-17T09:04:00.973Z",
  "resorts": {
   "snowbasin": {
    "lifts": "10/13",
@@ -37,7 +37,7 @@
    "storm": 0,
    "season": 136,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-17T07:00:00.000Z",
+   "updated": "2026-12-17T08:00:00.000Z",
    "ok": true
   },
   "brighton": {
@@ -78,7 +78,7 @@
    "season": 58,
    "where": "Mid-Mountain",
    "lifts": "12/32",
-   "trails": "50/209",
+   "trails": "52/209",
    "status": "Open",
    "updated": "2026-12-16T22:14:20-0700",
    "ok": true
