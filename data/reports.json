@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T11:53:41.637Z",
+ "at": "2026-12-18T13:11:54.408Z",
  "resorts": {
   "snowbasin": {
    "lifts": "10/13",
@@ -10,18 +10,18 @@
    "d7": 36,
    "base": 74,
    "season": 74,
-   "updated": "2026-12-17T12:17:00.000Z",
+   "updated": "2026-12-18T12:03:00.000Z",
    "ok": true
   },
   "snowbird": {
    "overnight": 0,
    "h24": 0,
-   "h48": 6,
-   "h72": 9,
+   "h48": 0,
+   "h72": 6,
    "d7": 26,
-   "base": 56,
+   "base": 55,
    "season": 139,
-   "updated": "2026-12-17T12:07:00.000Z",
+   "updated": "2026-12-18T12:30:00.000Z",
    "ok": true
   },
   "alta": {
@@ -33,11 +33,11 @@
    },
    "overnight": 0,
    "h24": 0,
-   "base": 57,
+   "base": 56,
    "storm": 0,
    "season": 136,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-18T11:00:00.000Z",
+   "updated": "2026-12-18T13:00:00.000Z",
    "ok": true
   },
   "brighton": {
@@ -56,16 +56,16 @@
   "solitude": {
    "overnight": 0,
    "h24": 0,
-   "h48": 3,
-   "h72": 3,
-   "d7": 12,
-   "base": 40,
+   "h48": 0,
+   "h72": 4,
+   "d7": 13,
+   "base": 37,
    "season": 99,
    "where": "Mid-Mountain",
    "lifts": "7/9",
    "trails": "54/82",
    "status": "Open",
-   "updated": "2026-12-17T05:48:13-0700",
+   "updated": "2026-12-18T05:35:47-0700",
    "ok": true
   },
   "deervalley": {
@@ -88,14 +88,14 @@
    "trails": "96/140",
    "overnight": 0,
    "h24": 0,
-   "h48": 7,
-   "d7": 28,
-   "base": 50,
+   "h48": 0,
+   "d7": 27,
+   "base": 48,
    "season": 119,
    "midOvernight": 0,
-   "midBase": 35,
+   "midBase": 33,
    "where": "Upper mountain",
-   "updated": "2026-12-17T13:00:00.000Z",
+   "updated": "2026-12-18T13:00:00.000Z",
    "ok": true
   }
  }
