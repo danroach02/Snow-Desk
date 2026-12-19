@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T13:01:14.320Z",
+ "at": "2026-12-19T13:52:02.486Z",
  "resorts": {
   "snowbasin": {
    "lifts": "13/13",
@@ -17,7 +17,7 @@
    "overnight": 0,
    "h24": 0,
    "h48": 0,
-   "h72": 6,
+   "h72": 0,
    "d7": 17,
    "base": 54,
    "season": 139,
@@ -37,7 +37,7 @@
    "storm": 0,
    "season": 136,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-19T12:00:00.000Z",
+   "updated": "2026-12-19T13:00:00.000Z",
    "ok": true
   },
   "brighton": {
@@ -86,16 +86,16 @@
   "jackson": {
    "lifts": "0/13",
    "trails": "98/140",
-   "overnight": 0,
-   "h24": 0,
-   "h48": 0,
-   "d7": 21,
+   "overnight": 2,
+   "h24": 2,
+   "h48": 2,
+   "d7": 23,
    "base": 48,
-   "season": 119,
-   "midOvernight": 0,
-   "midBase": 33,
+   "season": 121,
+   "midOvernight": 2,
+   "midBase": 34,
    "where": "Upper mountain",
-   "updated": "2026-12-18T13:00:00.000Z",
+   "updated": "2026-12-19T13:00:00.000Z",
    "ok": true
   }
  }
