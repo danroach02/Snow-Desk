@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T06:00:17.783Z",
+ "at": "2026-12-22T07:27:44.711Z",
  "resorts": {
   "snowbasin": {
    "lifts": "13/13",
@@ -18,7 +18,7 @@
    "h24": 7,
    "h48": 7,
    "h72": 7,
-   "d7": 16,
+   "d7": 13,
    "base": 58,
    "season": 146,
    "updated": "2026-12-21T23:00:00.000Z",
@@ -31,13 +31,13 @@
     "status": "4x4 or Chains Req",
     "message": ""
    },
-   "overnight": 7,
+   "overnight": 4,
    "h24": 7,
    "base": 58,
    "storm": 7,
-   "season": 143,
+   "season": 136,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-22T05:00:00.000Z",
+   "updated": "2026-12-22T07:00:00.000Z",
    "ok": true
   },
   "brighton": {
@@ -78,7 +78,7 @@
    "season": 59,
    "where": "Mid-Mountain",
    "lifts": "21/32",
-   "trails": "91/209",
+   "trails": "93/209",
    "status": "Open",
    "updated": "2026-12-21T05:30:25-0700",
    "ok": true
