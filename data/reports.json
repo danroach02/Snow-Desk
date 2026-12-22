@@ -1,9 +1,9 @@
 {
- "at": "2026-12-22T17:56:45.341Z",
+ "at": "2026-12-22T19:10:40.745Z",
  "resorts": {
   "snowbasin": {
    "lifts": "13/13",
-   "trails": "93/115",
+   "trails": "94/115",
    "overnight": 11,
    "h24": 13,
    "since5": null,
@@ -15,7 +15,7 @@
   },
   "snowbird": {
    "overnight": 2,
-   "h24": 7,
+   "h24": 6,
    "h48": 9,
    "h72": 9,
    "d7": 15,
@@ -31,13 +31,13 @@
     "status": "4x4 or Chains Req",
     "message": ""
    },
-   "overnight": 3,
-   "h24": 10,
-   "base": 58,
-   "storm": 3,
-   "season": 146,
+   "overnight": 5,
+   "h24": 9,
+   "base": 60,
+   "storm": 5,
+   "season": 148,
    "where": "12-hour total at the study plot",
-   "updated": "2026-12-22T17:00:00.000Z",
+   "updated": "2026-12-22T19:00:00.000Z",
    "ok": true
   },
   "brighton": {
@@ -48,7 +48,7 @@
    "d7": 5,
    "base": 44,
    "season": 140,
-   "lifts": "7/8",
+   "lifts": "8/8",
    "trails": "64/76",
    "updated": "2026-12-22T17:14:04Z",
    "ok": true
@@ -62,8 +62,8 @@
    "base": 38,
    "season": 105,
    "where": "Mid-Mountain",
-   "lifts": "6/9",
-   "trails": "42/82",
+   "lifts": "7/9",
+   "trails": "55/82",
    "status": "Open",
    "updated": "2026-12-22T05:57:18-0700",
    "ok": true
@@ -85,7 +85,7 @@
   },
   "jackson": {
    "lifts": "13/13",
-   "trails": "101/140",
+   "trails": "106/140",
    "overnight": 0,
    "h24": 2,
    "h48": 3,
