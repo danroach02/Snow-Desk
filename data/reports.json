@@ -1,9 +1,9 @@
 {
- "at": "2026-12-23T19:10:18.518Z",
+ "at": "2026-12-23T19:56:43.197Z",
  "resorts": {
   "snowbasin": {
    "lifts": "11/13",
-   "trails": "92/115",
+   "trails": "94/115",
    "overnight": 6,
    "h24": 17,
    "since5": null,
@@ -63,7 +63,7 @@
    "season": 114,
    "where": "Mid-Mountain",
    "lifts": "6/9",
-   "trails": "42/82",
+   "trails": "55/82",
    "status": "Open",
    "updated": "2026-12-23T07:28:19-0700",
    "ok": true
@@ -78,7 +78,7 @@
    "season": 65,
    "where": "Mid-Mountain",
    "lifts": "22/32",
-   "trails": "93/209",
+   "trails": "96/209",
    "status": "Open",
    "updated": "2026-12-23T05:26:52-0700",
    "ok": true
